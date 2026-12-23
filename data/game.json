@@ -1,14 +1,41 @@
 {
- "turn": 0,
+ "turn": 1,
  "game": 1,
- "moves": [],
+ "moves": [
+  3,
+  3
+ ],
  "status": "playing",
- "talk": null,
+ "talk": {
+  "attack": [
+   3,
+   "best open ground"
+  ],
+  "defence": [
+   2,
+   "crowds them out"
+  ],
+  "vetoed": [],
+  "manager": [
+   3,
+   "Sided with attack."
+  ]
+ },
  "score": {
   "visitors": 0,
   "agents": 0,
   "draws": 0
  },
- "recent": [],
- "players": {}
+ "recent": [
+  [
+   "Xombi17",
+   3
+  ]
+ ],
+ "players": {
+  "Xombi17": {
+   "moves": 1,
+   "wins": 0
+  }
+ }
 }
