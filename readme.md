@@ -1,7 +1,9 @@
 <!-- Drawn by scripts/build.py. Edit the words here, and projects or links in scripts/content.py.
-     Keep the next line in one piece: GitHub breaks a linked picture that spans lines. -->
+     Keep the next line in one piece: GitHub breaks a linked picture that spans lines.
+     Phone sources say "scheme:dark" with no space on purpose. With a space, GitHub shows
+     the phone image on desktops whose owner has forced dark mode in their settings. -->
 
-<a href="https://www.varadjoshi.dev"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/skyline-dark-small.svg"><source media="(max-width: 700px)" srcset="assets/skyline-light-small.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg"><img src="assets/skyline-light.svg" alt="Varad Joshi. I build multi-agent AI and the apps around it. Behind the station sign is a Mumbai skyline where each tower is one week of my commits."></picture></a>
+<a href="https://www.varadjoshi.dev"><picture><source media="(max-width: 700px) and (prefers-color-scheme:dark)" srcset="assets/skyline-dark-small.svg"><source media="(max-width: 700px)" srcset="assets/skyline-light-small.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg"><img src="assets/skyline-light.svg" alt="Varad Joshi. I build multi-agent AI and the apps around it. Behind the station sign is a Mumbai skyline where each tower is one week of my commits."></picture></a>
 
 <a href="https://www.varadjoshi.dev"><img src="assets/sign-portfolio.svg" alt="Portfolio"></a>
 <a href="https://www.varadjoshi.dev/Varad_Joshi_Resume.pdf"><img src="assets/sign-resume.svg" alt="Resume"></a>
@@ -39,7 +41,7 @@ More stops: [Vaxi Babu](https://github.com/Xombi17/Vaxi-Babu), a voice-first vac
 ## Tech stack
 
 <picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/map-dark-small.svg">
+  <source media="(max-width: 700px) and (prefers-color-scheme:dark)" srcset="assets/map-dark-small.svg">
   <source media="(max-width: 700px)" srcset="assets/map-light-small.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.svg">
   <img src="assets/map-light.svg" alt="My stack as a rail map with four lines: AI and ML, backend, frontend, and data and cloud. Projects sit where the lines meet.">
