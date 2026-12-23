@@ -1,0 +1,11 @@
+{
+  "name": "station",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "loop": "node build.mjs --loop && python3 encode.py"
+  },
+  "dependencies": { "three": "0.188.0" },
+  "devDependencies": { "esbuild": "^0.28.0" }
+}

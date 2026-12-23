@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varad Joshi's station</title>
+<meta name="description" content="A Mumbai local station cut out of the coast, in Three.js. Drag to look around.">
+<meta name="theme-color" content="#e8e3da" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; }
+  body { background: #e8e3da; color: #2a2620; font: 500 16px/1.5 system-ui, sans-serif; transition: background-color .9s, color .9s; }
+  body.night { background: #0d1117; color: #c9d4e6; }
+  canvas { display: block; width: 100vw; height: 100vh; height: 100dvh; touch-action: none; cursor: grab; }
+  canvas:active { cursor: grabbing; }
+  nav { position: fixed; inset: max(16px, env(safe-area-inset-top)) 16px auto; display: flex; justify-content: space-between; gap: 12px; pointer-events: none; }
+  nav > * { pointer-events: auto; font: 700 15px/1 system-ui, sans-serif; color: #15130c; background: #ffd21a; border: 2px solid #15130c; border-radius: 7px; padding: 12px 14px; text-decoration: none; cursor: pointer; }
+  nav > :hover { background: #ffe05a; }
+  nav > :focus-visible { outline: 3px solid #2f7de1; outline-offset: 2px; }
+  .note { position: fixed; inset: auto 0 max(18px, env(safe-area-inset-bottom)); margin: 0; text-align: center; pointer-events: none; transition: opacity .6s; }
+  .note.gone { opacity: 0; }
+  .fail { display: none; } .nogl .fail { display: grid; place-content: center; position: fixed; inset: 0; text-align: center; padding: 24px; } .nogl .note, .nogl button { display: none; }
+</style>
+<canvas aria-label="A 3D Mumbai station on a cut-away block of coast, with a local train passing and a duck fishing from the jetty"></canvas>
+<nav><a href="https://github.com/Xombi17">Back to GitHub</a><button type="button">Switch to night</button></nav>
+<p class="note">Drag to look around. Tap the water.</p>
+<p class="fail">This needs WebGL, which your browser has turned off.</p>
+<script src="station.js"></script>
+</html>
