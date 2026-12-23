@@ -5,7 +5,7 @@
 
 <a href="https://www.varadjoshi.dev"><picture><source media="(max-width: 700px) and (prefers-color-scheme:dark)" srcset="assets/skyline-dark-small.svg"><source media="(max-width: 700px)" srcset="assets/skyline-light-small.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg"><img src="assets/skyline-light.svg" alt="Varad Joshi. I build multi-agent AI and the apps around it. Behind the station sign is a Mumbai skyline where each tower is one week of my commits."></picture></a>
 
-<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/station-night-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/station-day-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/station-night.webp"><img align="right" width="400" src="assets/station-day.webp" alt="A 3D cube cut out of a Mumbai station: a local train crosses a stone viaduct over the sea, past a yellow Varad Joshi sign, while a duck fishes from the jetty."></picture>
+<a href="https://xombi17.github.io/Xombi17/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/station-night-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/station-day-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/station-night.webp"><img align="right" width="400" src="assets/station-day.webp" alt="A 3D cube cut out of a Mumbai station: a local train crosses a stone viaduct over the sea, past a yellow Varad Joshi sign, while a duck fishes from the jetty. Opens the version you can drag around."></picture></a>
 
 <a href="https://www.varadjoshi.dev"><img src="assets/sign-portfolio.svg" alt="Portfolio"></a>
 <a href="https://www.varadjoshi.dev/Varad_Joshi_Resume.pdf"><img src="assets/sign-resume.svg" alt="Resume"></a>
@@ -16,6 +16,8 @@
 I'm a third-year Computer Engineering student in Mumbai (CGPA 8.7, graduating 2028) and Management Lead at Google Developer Groups on my campus. I like building things people can actually use: a model or a few agents doing the thinking, FastAPI behind them, and a Next.js front end on top.
 
 **I'm looking for internships** in AI/ML, backend and full-stack. [Get in touch](https://www.varadjoshi.dev/#contact).
+
+The 3D station is a real scene. [Drag it around](https://xombi17.github.io/Xombi17/), tap the water, or switch to night.
 
 <br clear="right">
 
