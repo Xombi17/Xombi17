@@ -1,25 +1,87 @@
+<!-- Drawn by scripts/build.py. Edit the words here, and projects or links in scripts/content.py. -->
+<a href="https://www.varadjoshi.dev"><picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/skyline-dark-small.svg">
+  <source media="(max-width: 700px)" srcset="assets/skyline-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg">
+  <img src="assets/skyline-light.svg" alt="Varad Joshi. I build multi-agent AI and the apps around it. Behind the station sign is a Mumbai skyline where each tower is one week of my commits.">
+</picture></a>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/varad_joshi17) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/varad-amit-joshi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:varadaj47@gmail.com) 
+<a href="https://www.varadjoshi.dev"><img src="assets/sign-portfolio.svg" alt="Portfolio"></a>
+<a href="https://www.varadjoshi.dev/Varad_Joshi_Resume.pdf"><img src="assets/sign-resume.svg" alt="Resume"></a>
+<a href="https://www.linkedin.com/in/varad-amit-joshi"><img src="assets/sign-linkedin.svg" alt="LinkedIn"></a>
+<a href="https://www.varadjoshi.dev/#contact"><img src="assets/sign-contact.svg" alt="Contact"></a>
+<a href="https://instagram.com/varad_joshi17"><img src="assets/sign-instagram.svg" alt="Instagram"></a>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=flat&logo=markdown&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=flat&logo=Adobe%20Lightroom&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Xombi17&theme=shadow_blue&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Xombi17&theme=shadow_blue&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Xombi17&theme=shadow_blue&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+I'm a third-year Computer Engineering student in Mumbai (CGPA 8.7, graduating 2028) and Management Lead at Google Developer Groups on my campus. I like building things people can actually use: a model or a few agents doing the thinking, FastAPI behind them, and a Next.js front end on top.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Xombi17&theme=shadow_blue&no-frame=false&no-bg=true&margin-w=4)
+## Projects
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Xombi17&limit=5&theme=shadow_blue&combine_all_yearly_contributions=true)
+Tap a ticket to open the live demo. The stripe on top shows which lines of my stack it runs on.
 
----
-[![](https://visitcount.itsvg.in/api?id=Xombi17&icon=0&color=0)](https://visitcount.itsvg.in)
+<a href="https://wellsync-ai.vercel.app"><img src="assets/ticket-wellsync.svg" alt="WellSync AI. Four agents negotiate your day and any of them can veto the plan. Under 1.5 seconds to agree. 4th nationally at Innov-AI, IIT Hyderabad."></a>
+<a href="https://fintel-ai.vercel.app"><img src="assets/ticket-fintel.svg" alt="FinTel AI. Stock research from SEC filings and live market data, with 15+ specialised agents. Finalist, Mumbai Hacks 2025."></a>
+<a href="https://brain-bytes-hackathon.vercel.app"><img src="assets/ticket-brainbytes.svg" alt="BrainBytes. Catches cloned voices, then explains how it could tell. 2.22% equal error rate on ASVspoof 2019."></a>
+<a href="https://mosaic-lemon-nu.vercel.app"><img src="assets/ticket-ulpin.svg" alt="3D ULPIN. Turns a flat floor plan into a 3D building on a real map. Wall IoU of 0.57, up from a 0.39 baseline."></a>
+<a href="https://beluga-sable-seven.vercel.app"><img src="assets/ticket-beluga.svg" alt="Beluga. Spots wrecks, pipelines and lost fishing gear in sonar. Tested on 6,820 held-out images."></a>
+<a href="https://vyaparflow-frontend.vercel.app"><img src="assets/ticket-vyaparflow.svg" alt="VyaparFlow. Shopkeepers update stock by talking, in Hindi or Hinglish. Android and web."></a>
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/https://buymeacoffee.com/varad_17) 
+<details>
+<summary><b>How each one works, with code where it's public</b></summary>
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **WellSync AI.** A manager agent decides who speaks first based on your state, then the fitness, nutrition and sleep agents bargain over one daily plan. Async FastAPI streaming over SSE, in Docker on Hugging Face Spaces. [Code](https://github.com/Xombi17/Team-Hackys-Innov-AI-tion) · [Case study](https://www.varadjoshi.dev/projects/wellsync-ai)
+- **FinTel AI.** Retrieval over SEC 10-K filings and live market APIs, with Sharpe, Sortino and Monte Carlo modules. You can also query it from Telegram or over MCP.
+- **BrainBytes.** Two detectors side by side, WavLM and an LFCC-LCNN, inside a five-node LangGraph pipeline. Gemini writes up each verdict in under 1.2 s. [Case study](https://www.varadjoshi.dev/projects/brainbytes)
+- **3D ULPIN.** YOLO11-seg fine-tuned on 1,200 CubiCasa5K floor plans finds the walls. FastAPI turns them into a georeferenced 3D model with a land-parcel ID, shown with MapLibre and three.js.
+- **Beluga.** YOLOv8s over side-scan sonar, 10 hazard classes, 0.648 precision and 0.584 mAP50. It scores its own uncertainty, and a Next.js dashboard ranks what a person should check first. [Case study](https://www.varadjoshi.dev/projects/beluga)
+- **VyaparFlow.** Say what came in, check the draft, confirm. Stock doesn't change until you do. Built for HackOdisha 6.0. [Code](https://github.com/Xombi17/vyaparflow)
+
+More stops: [Vaxi Babu](https://github.com/Xombi17/Vaxi-Babu), a voice-first vaccination tracker in 7+ Indian languages ([demo](https://well-sync-nine.vercel.app)). [Bidstand](https://github.com/Xombi17/11Auction), a live auction where the server owns the clock ([demo](https://11-auction-web.vercel.app)). [VigilantVision](https://github.com/Xombi17/VigilantVision), retail theft detection on live video at 30+ FPS. [repovideo](https://github.com/Xombi17/repo-video), a CLI that turns a codebase into a narrated demo video.
+
+</details>
+
+## Tech stack
+
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/map-dark-small.svg">
+  <source media="(max-width: 700px)" srcset="assets/map-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.svg">
+  <img src="assets/map-light.svg" alt="My stack as a rail map with four lines: AI and ML, backend, frontend, and data and cloud. Projects sit where the lines meet.">
+</picture>
+
+**AI and ML:** Python, scikit-learn, OpenCV, YOLOv8 and YOLO11, ByteTrack, LangGraph, CrewAI, RAG, vector search, Gemini, MCP<br>
+**Backend:** FastAPI, Django, Node.js, Express, REST, WebSockets<br>
+**Frontend:** TypeScript, JavaScript, React, Next.js, Tailwind CSS, three.js, Flutter<br>
+**Data and cloud:** PostgreSQL, Prisma, MongoDB, Redis, Supabase, Firebase, Docker, AWS (EC2, S3), Vercel
+
+## What I'm working on
+
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/departures-small.svg">
+  <img src="assets/departures.svg" alt="An LED departure board listing my latest pushes, with contribution counts scrolling underneath. Updated daily.">
+</picture>
+
+<!-- upstream:start -->
+Latest pull request merged into someone else's project: [fix(ai): align prompt activity counts with 90-day commits](https://github.com/Priyanshu-byte-coder/devtrack/pull/4957) in **devtrack** (451 stars).
+<!-- upstream:end -->
+
+## Play against my agents
+
+Connect Four, everyone against three agents. One attacks, one defends, and a manager reads ahead and can veto them both. It's the idea behind WellSync, shrunk to a board. Pick a column, submit the issue it opens, and refresh in about a minute.
+
+<!-- game:start -->
+<a href="https://github.com/Xombi17/Xombi17/issues/new?title=c4%7C1&amp;body=Press%20the%20green%20button%20to%20make%20this%20move.%20A%20bot%20plays%20it%2C%20replies%20here%20and%20closes%20the%20issue%20in%20under%20a%20minute."><picture><source media="(max-width: 700px)" srcset="assets/game/0-1-s.svg"><img src="assets/game/0-1.svg" alt="Drop in column 1"></picture></a><a href="https://github.com/Xombi17/Xombi17/issues/new?title=c4%7C2&amp;body=Press%20the%20green%20button%20to%20make%20this%20move.%20A%20bot%20plays%20it%2C%20replies%20here%20and%20closes%20the%20issue%20in%20under%20a%20minute."><picture><source media="(max-width: 700px)" srcset="assets/game/0-2-s.svg"><img src="assets/game/0-2.svg" alt="Drop in column 2"></picture></a><a href="https://github.com/Xombi17/Xombi17/issues/new?title=c4%7C3&amp;body=Press%20the%20green%20button%20to%20make%20this%20move.%20A%20bot%20plays%20it%2C%20replies%20here%20and%20closes%20the%20issue%20in%20under%20a%20minute."><picture><source media="(max-width: 700px)" srcset="assets/game/0-3-s.svg"><img src="assets/game/0-3.svg" alt="Drop in column 3"></picture></a><a href="https://github.com/Xombi17/Xombi17/issues/new?title=c4%7C4&amp;body=Press%20the%20green%20button%20to%20make%20this%20move.%20A%20bot%20plays%20it%2C%20replies%20here%20and%20closes%20the%20issue%20in%20under%20a%20minute."><picture><source media="(max-width: 700px)" srcset="assets/game/0-4-s.svg"><img src="assets/game/0-4.svg" alt="Drop in column 4"></picture></a><a href="https://github.com/Xombi17/Xombi17/issues/new?title=c4%7C5&amp;body=Press%20the%20green%20button%20to%20make%20this%20move.%20A%20bot%20plays%20it%2C%20replies%20here%20and%20closes%20the%20issue%20in%20under%20a%20minute."><picture><source media="(max-width: 700px)" srcset="assets/game/0-5-s.svg"><img src="assets/game/0-5.svg" alt="Drop in column 5"></picture></a><a href="https://github.com/Xombi17/Xombi17/issues/new?title=c4%7C6&amp;body=Press%20the%20green%20button%20to%20make%20this%20move.%20A%20bot%20plays%20it%2C%20replies%20here%20and%20closes%20the%20issue%20in%20under%20a%20minute."><picture><source media="(max-width: 700px)" srcset="assets/game/0-6-s.svg"><img src="assets/game/0-6.svg" alt="Drop in column 6"></picture></a><a href="https://github.com/Xombi17/Xombi17/issues/new?title=c4%7C7&amp;body=Press%20the%20green%20button%20to%20make%20this%20move.%20A%20bot%20plays%20it%2C%20replies%20here%20and%20closes%20the%20issue%20in%20under%20a%20minute."><picture><source media="(max-width: 700px)" srcset="assets/game/0-7-s.svg"><img src="assets/game/0-7.svg" alt="Drop in column 7"></picture></a>
+<picture><source media="(max-width: 700px)" srcset="assets/game/0-talk-s.svg"><img src="assets/game/0-talk.svg" alt="The agents have not moved yet."></picture>
+<!-- game:end -->
+
+## Experience
+
+**Frontend Developer Intern, Modula** · Feb to Apr 2026, remote<br>
+Built the interface and interactive docs for an ML model version-control platform, including DAG views for browsing checkpoints. Helped raise onboarding completion by 30%.
+
+**Management Lead, Google Developer Groups on Campus, Fr. CRCE** · 2025 to now<br>
+Run operations and outreach for the Bit N Build hackathon, which drew 1,000+ teams, three times its previous best. Also built event and registration sites that stayed under 750 ms at peak, and the tool that messaged 4,000+ registrants.
+
+**Awards:** 4th nationally at Innov-AI, IIT Hyderabad · Finalist at Mumbai Hacks 2025 · Finalist at GenAI Hackathon 2025<br>
+**Certificates:** [AI/ML, IIT Mandi](https://verify.masaischool.com/certificate/M3c2txRjMe) · [Google Cloud Engineering](https://www.credly.com/badges/1c8c5a4a-d7ab-43de-9d39-b06f91a4016f) · [AWS Academy Cloud Architecting](https://www.credly.com/badges/82b816d1-0231-4c53-8022-2fc8a4d6b50d)
+
+<sub>Everything above is drawn by [a few Python scripts](scripts) in this repo and redrawn every night. Switch GitHub between light and dark to change the time of day.</sub>

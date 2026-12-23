@@ -1,0 +1,35 @@
+"""Everything you would edit by hand lives here."""
+
+LOGIN = "Xombi17"
+
+# Repos that never show on the departures board: coursework, forks of forms, this one.
+HIDE_REPOS = r"(?i)^(xombi17|css-.*|dwm|fsd.*|.*(lab|practical|practicall|experiment|assignment|exp\d+|submissions?|-qb).*)$"
+
+LINES = {
+    "ai": ("AI and ML", "#E8503A"),
+    "be": ("Backend", "#2F7DE1"),
+    "fe": ("Frontend", "#18A071"),
+    "cl": ("Data and cloud", "#E0A100"),
+}
+
+# Tickets: title, two-line pitch, big number, what it measures, stamp, lines it runs on, link
+TICKETS = [
+    dict(id="wellsync", title="WellSync AI", pitch="Four agents negotiate your day. Any of them can veto the plan.",
+         stat="<1.5s", label="for the agents to agree", stamp=("4TH NATIONALLY", "INNOV-AI, IIT HYDERABAD"),
+         lines=["ai", "be", "fe", "cl"]),
+    dict(id="fintel", title="FinTel AI", pitch="Stock research from SEC filings and live market data.",
+         stat="15+", label="specialised agents", stamp=("FINALIST", "MUMBAI HACKS 2025"), lines=["ai", "be"]),
+    dict(id="brainbytes", title="BrainBytes", pitch="Catches cloned voices, then explains how it could tell.",
+         stat="2.22%", label="equal error rate, ASVspoof 2019", stamp=None, lines=["ai", "be"]),
+    dict(id="ulpin", title="3D ULPIN", pitch="Turns a flat floor plan into a 3D building on a real map.",
+         stat="0.57", label="wall IoU, up from a 0.39 baseline", stamp=None, lines=["ai", "be", "fe"]),
+    dict(id="beluga", title="Beluga", pitch="Spots wrecks, pipelines and lost fishing gear in sonar.",
+         stat="6,820", label="held-out sonar images tested", stamp=None, lines=["ai", "be", "fe"]),
+    dict(id="vyaparflow", title="VyaparFlow", pitch="Shopkeepers update stock by talking, in Hindi or Hinglish.",
+         stat="Voice", label="first, on Android and web", stamp=None, lines=["be", "fe"]),
+]
+
+SIGNS = [
+    ("portfolio", "Portfolio", None), ("resume", "Resume", None), ("linkedin", "LinkedIn", "linkedin"),
+    ("contact", "Contact", None), ("instagram", "Instagram", "instagram"),
+]

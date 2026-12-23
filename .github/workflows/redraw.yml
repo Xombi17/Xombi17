@@ -1,0 +1,38 @@
+name: Redraw the profile
+
+on:
+  schedule:
+    - cron: "43 18 * * *" # 00:13 in Mumbai
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/redraw.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme
+  cancel-in-progress: false
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Fetch and draw
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/build.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A assets data readme.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Redraw for $(TZ=Asia/Kolkata date '+%d %b %Y')"
+          git pull --rebase
+          git push
