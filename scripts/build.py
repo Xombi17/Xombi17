@@ -17,7 +17,7 @@ import game
 import railmap
 import skyline
 import tickets
-from content import LOGIN, SIGNS, TICKETS
+from content import LOGIN, SIGNS, TICKETS, listed
 
 ROOT = game.ROOT
 DATA = ROOT / "data" / "profile.json"
@@ -55,7 +55,8 @@ def fetch(token):
         "counts": [d["contributionCount"] for d in days],
         "followers": u["followers"]["totalCount"], "merged_prs": u["pullRequests"]["totalCount"],
         "public_repos": u["repositories"]["totalCount"],
-        "repos": [[r["name"], (r["primaryLanguage"] or {}).get("name", ""), r["pushedAt"]] for r in u["repositories"]["nodes"]],
+        "repos": [[r["name"], (r["primaryLanguage"] or {}).get("name", ""), r["pushedAt"]]
+                  for r in u["repositories"]["nodes"] if listed(r["name"])],   # hidden repos never reach the saved data
         "upstream": [[p["repository"]["nameWithOwner"], p["repository"]["stargazerCount"], p["title"], p["url"], p["mergedAt"][:10]]
                      for p in prs if p["repository"]["stargazerCount"] >= 25][:3],
     }

@@ -377,11 +377,6 @@
  "public_repos": 78,
  "repos": [
   [
-   "Xombi17",
-   "Python",
-   "2026-12-23T10:05:16Z"
-  ],
-  [
    "vyaparflow",
    "Kotlin",
    "2026-12-13T12:00:44Z"
@@ -400,11 +395,6 @@
    "lectify",
    "Python",
    "2026-11-21T10:46:31Z"
-  ],
-  [
-   "youtube-studio",
-   "JavaScript",
-   "2026-11-19T15:32:41Z"
   ],
   [
    "whistle-assistant",
@@ -437,11 +427,6 @@
    "2026-11-10T05:37:39Z"
   ],
   [
-   "css-practicall",
-   "Python",
-   "2026-11-04T17:49:55Z"
-  ],
-  [
    "burstforge",
    "Go",
    "2026-11-04T02:41:22Z"
@@ -462,11 +447,6 @@
    "2026-10-29T07:59:02Z"
   ],
   [
-   "css-virtual-lab",
-   "JavaScript",
-   "2026-10-27T07:15:50Z"
-  ],
-  [
    "VoxFlow",
    "Python",
    "2026-10-20T10:12:42Z"
@@ -485,16 +465,6 @@
    "whatsapp-pr-messaging",
    "JavaScript",
    "2026-09-21T03:47:43Z"
-  ],
-  [
-   "cloud-computing-lab5-assignment2",
-   "HTML",
-   "2026-08-20T16:17:24Z"
-  ],
-  [
-   "cloud-computing-lab5-assignment1",
-   "",
-   "2026-08-20T16:16:34Z"
   ],
   [
    "VigilantVision",
@@ -527,54 +497,14 @@
    "2026-05-10T11:15:01Z"
   ],
   [
-   "Fsd-Mini-Project",
-   "TypeScript",
-   "2026-04-30T16:59:55Z"
-  ],
-  [
-   "fsd_exp8",
-   "JavaScript",
-   "2026-04-16T19:52:59Z"
-  ],
-  [
    "aegis-cybersecurity-dashboard-design",
    "TypeScript",
    "2026-04-14T13:17:33Z"
   ],
   [
-   "Fsd-Experiment6",
-   "JavaScript",
-   "2026-04-10T17:52:02Z"
-  ],
-  [
    "MineServerKit",
    "Python",
    "2026-04-05T09:26:50Z"
-  ],
-  [
-   "Fsd_Experiment5",
-   "JavaScript",
-   "2026-03-27T02:50:28Z"
-  ],
-  [
-   "FSD_EXPERIMENT4",
-   "JavaScript",
-   "2026-03-13T06:20:05Z"
-  ],
-  [
-   "FSD_EXPERIMENT3",
-   "JavaScript",
-   "2026-03-13T06:06:33Z"
-  ],
-  [
-   "fsd-qb",
-   "JavaScript",
-   "2026-03-04T07:47:37Z"
-  ],
-  [
-   "FSD_EXPERIMENT2",
-   "JavaScript",
-   "2026-02-27T04:21:37Z"
   ]
  ],
  "upstream": [

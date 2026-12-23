@@ -1,9 +1,19 @@
 """Everything you would edit by hand lives here."""
+import hashlib
+import re
 
 LOGIN = "Xombi17"
 
-# Repos that never show on the departures board: coursework, forks of forms, this one.
-HIDE_REPOS = r"(?i)^(xombi17|css-.*|dwm|fsd.*|.*(lab|practical|practicall|experiment|assignment|exp\d+|submissions?|-qb).*)$"
+# Repos that never show on the departures board: coursework and this one.
+HIDE_REPOS = re.compile(r"(?i)^(xombi17|css-.*|dwm|fsd.*|.*(lab|practical|practicall|experiment|assignment|exp\d+|submissions?|-qb).*)$")
+# Hidden without naming them here, since this file is public. To add one:
+#   python3 -c "import hashlib; print(hashlib.sha256(b'repo-name').hexdigest()[:12])"
+HIDE_QUIETLY = {"b00ab5f332b1"}
+
+
+def listed(repo):
+    return not HIDE_REPOS.match(repo) and hashlib.sha256(repo.lower().encode()).hexdigest()[:12] not in HIDE_QUIETLY
+
 
 LINES = {
     "ai": ("AI and ML", "#E8503A"),

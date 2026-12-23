@@ -1,8 +1,7 @@
 """The LED indicator: latest pushes, redrawn every day."""
-import re
 from datetime import date
 
-from content import HIDE_REPOS
+from content import listed
 from skyline import streaks
 from svgkit import Svg, led, led_width, n
 
@@ -21,7 +20,7 @@ def fit(text, chars):
 
 def render(data, mobile=False):
     today = date.fromisoformat(data["updated"])
-    repos = [r for r in data["repos"] if not re.match(HIDE_REPOS, r[0])][:5]
+    repos = [r for r in data["repos"] if listed(r[0])][:5]
     if mobile:
         W, pitch, cols = 420, 3, 132
     else:

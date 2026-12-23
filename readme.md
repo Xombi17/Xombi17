@@ -13,6 +13,8 @@
 
 I'm a third-year Computer Engineering student in Mumbai (CGPA 8.7, graduating 2028) and Management Lead at Google Developer Groups on my campus. I like building things people can actually use: a model or a few agents doing the thinking, FastAPI behind them, and a Next.js front end on top.
 
+**I'm looking for internships** in AI/ML, backend and full-stack. [Get in touch](https://www.varadjoshi.dev/#contact).
+
 ## Projects
 
 Tap a ticket to open the live demo. The stripe on top shows which lines of my stack it runs on.
