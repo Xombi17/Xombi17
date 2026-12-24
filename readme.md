@@ -68,7 +68,7 @@ More stops: [Vaxi Babu](https://github.com/Xombi17/Vaxi-Babu), a voice-first vac
 </picture>
 
 <!-- upstream:start -->
-Latest pull request merged into someone else's project: [fix(ai): align prompt activity counts with 90-day commits](https://github.com/Priyanshu-byte-coder/devtrack/pull/4957) in **devtrack** (451 stars).
+Latest pull request merged into someone else's project: [fix(ai): align prompt activity counts with 90-day commits](https://github.com/Priyanshu-byte-coder/devtrack/pull/4957) in **devtrack** (454 stars).
 <!-- upstream:end -->
 
 ## Play against my agents
