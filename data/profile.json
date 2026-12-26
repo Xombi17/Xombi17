@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26",
- "total": 2485,
+ "updated": "2026-12-27",
+ "total": 2811,
  "start": "2025-12-21",
  "counts": [
   4,
@@ -372,7 +372,8 @@
   2,
   69,
   4,
-  0
+  0,
+  326
  ],
  "followers": 37,
  "merged_prs": 33,
@@ -512,7 +513,7 @@
  "upstream": [
   [
    "Priyanshu-byte-coder/devtrack",
-   454,
+   457,
    "fix(ai): align prompt activity counts with 90-day commits",
    "https://github.com/Priyanshu-byte-coder/devtrack/pull/4957",
    "2026-12-20"
