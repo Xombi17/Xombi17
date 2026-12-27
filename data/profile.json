@@ -1,15 +1,8 @@
 {
- "updated": "2026-12-27",
- "total": 2811,
- "start": "2025-12-21",
+ "updated": "2026-12-28",
+ "total": 2952,
+ "start": "2025-12-28",
  "counts": [
-  4,
-  0,
-  11,
-  33,
-  28,
-  19,
-  1,
   0,
   0,
   0,
@@ -373,12 +366,18 @@
   69,
   4,
   0,
-  326
+  326,
+  141
  ],
  "followers": 37,
- "merged_prs": 33,
- "public_repos": 78,
+ "merged_prs": 135,
+ "public_repos": 79,
  "repos": [
+  [
+   "Soi",
+   "TypeScript",
+   "2026-12-27T00:59:07Z"
+  ],
   [
    "vyaparflow",
    "Kotlin",
@@ -513,7 +512,7 @@
  "upstream": [
   [
    "Priyanshu-byte-coder/devtrack",
-   457,
+   460,
    "fix(ai): align prompt activity counts with 90-day commits",
    "https://github.com/Priyanshu-byte-coder/devtrack/pull/4957",
    "2026-12-20"
