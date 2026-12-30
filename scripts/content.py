@@ -24,13 +24,14 @@ LINES = {
 
 # Tickets: title, two-line pitch, big number, what it measures, stamp, lines it runs on, link
 TICKETS = [
+    dict(id="soi", title="Soi", pitch="Pay Thai shop QR codes straight from your own crypto wallet.",
+         stat="8s", label="from paid to settled, on testnet", stamp=("PRIZE WINNER", "ETHCHIANGMAI 2026"),
+         lines=["be", "fe", "cl"]),
     dict(id="wellsync", title="WellSync AI", pitch="Four agents negotiate your day. Any of them can veto the plan.",
          stat="<1.5s", label="for the agents to agree", stamp=("4TH NATIONALLY", "INNOV-AI, IIT HYDERABAD"),
          lines=["ai", "be", "fe", "cl"]),
     dict(id="fintel", title="FinTel AI", pitch="Stock research from SEC filings and live market data.",
          stat="15+", label="specialised agents", stamp=("FINALIST", "MUMBAI HACKS 2025"), lines=["ai", "be"]),
-    dict(id="brainbytes", title="BrainBytes", pitch="Catches cloned voices, then explains how it could tell.",
-         stat="2.22%", label="equal error rate, ASVspoof 2019", stamp=None, lines=["ai", "be"]),
     dict(id="ulpin", title="3D ULPIN", pitch="Turns a flat floor plan into a 3D building on a real map.",
          stat="0.57", label="wall IoU, up from a 0.39 baseline", stamp=None, lines=["ai", "be", "fe"]),
     dict(id="beluga", title="Beluga", pitch="Spots wrecks, pipelines and lost fishing gear in sonar.",

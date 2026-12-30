@@ -25,9 +25,9 @@ The 3D station is a real scene. [Drag it around](https://xombi17.github.io/Xombi
 
 Tap a ticket to open the live demo. The stripe on top shows which lines of my stack it runs on.
 
+<a href="https://soi-eth.vercel.app"><img src="assets/ticket-soi.svg" alt="Soi. Pay Thai shop QR codes straight from your own crypto wallet. 8 seconds from paid to settled, on testnet. Prize winner in the PayFi and RWA track, ETHChiangmai 2026."></a>
 <a href="https://wellsync-ai.vercel.app"><img src="assets/ticket-wellsync.svg" alt="WellSync AI. Four agents negotiate your day and any of them can veto the plan. Under 1.5 seconds to agree. 4th nationally at Innov-AI, IIT Hyderabad."></a>
 <a href="https://fintel-ai.vercel.app"><img src="assets/ticket-fintel.svg" alt="FinTel AI. Stock research from SEC filings and live market data, with 15+ specialised agents. Finalist, Mumbai Hacks 2025."></a>
-<a href="https://brain-bytes-hackathon.vercel.app"><img src="assets/ticket-brainbytes.svg" alt="BrainBytes. Catches cloned voices, then explains how it could tell. 2.22% equal error rate on ASVspoof 2019."></a>
 <a href="https://mosaic-lemon-nu.vercel.app"><img src="assets/ticket-ulpin.svg" alt="3D ULPIN. Turns a flat floor plan into a 3D building on a real map. Wall IoU of 0.57, up from a 0.39 baseline."></a>
 <a href="https://beluga-sable-seven.vercel.app"><img src="assets/ticket-beluga.svg" alt="Beluga. Spots wrecks, pipelines and lost fishing gear in sonar. Tested on 6,820 held-out images."></a>
 <a href="https://vyaparflow-frontend.vercel.app"><img src="assets/ticket-vyaparflow.svg" alt="VyaparFlow. Shopkeepers update stock by talking, in Hindi or Hinglish. Android and web."></a>
@@ -35,9 +35,9 @@ Tap a ticket to open the live demo. The stripe on top shows which lines of my st
 <details>
 <summary><b>How each one works, with code where it's public</b></summary>
 
+- **Soi.** Scan the PromptPay QR a Thai shop already has and pay from your own wallet. The money waits in a contract, so you can take back a stalled payment yourself, and a Kleros court rules when a prepaid booking goes wrong. Three of us built it in two days at ETHChiangmai 2026. It runs on test money, and the baht payout is simulated. [Code](https://github.com/Xombi17/Soi) · [Case study](https://www.varadjoshi.dev/projects/soi) · [Demo video](https://youtu.be/baAMjOs7_Ls)
 - **WellSync AI.** A manager agent decides who speaks first based on your state, then the fitness, nutrition and sleep agents bargain over one daily plan. Async FastAPI streaming over SSE, in Docker on Hugging Face Spaces. [Code](https://github.com/Xombi17/Team-Hackys-Innov-AI-tion) · [Case study](https://www.varadjoshi.dev/projects/wellsync-ai)
 - **FinTel AI.** Retrieval over SEC 10-K filings and live market APIs, with Sharpe, Sortino and Monte Carlo modules. You can also query it from Telegram or over MCP.
-- **BrainBytes.** Two detectors side by side, WavLM and an LFCC-LCNN, inside a five-node LangGraph pipeline. Gemini writes up each verdict in under 1.2 s. [Case study](https://www.varadjoshi.dev/projects/brainbytes)
 - **3D ULPIN.** YOLO11-seg fine-tuned on 1,200 CubiCasa5K floor plans finds the walls. FastAPI turns them into a georeferenced 3D model with a land-parcel ID, shown with MapLibre and three.js.
 - **Beluga.** YOLOv8s over side-scan sonar, 10 hazard classes, 0.648 precision and 0.584 mAP50. It scores its own uncertainty, and a Next.js dashboard ranks what a person should check first. [Case study](https://www.varadjoshi.dev/projects/beluga)
 - **VyaparFlow.** Say what came in, check the draft, confirm. Stock doesn't change until you do. Built for HackOdisha 6.0. [Code](https://github.com/Xombi17/vyaparflow)
@@ -88,7 +88,7 @@ Built the interface and interactive docs for an ML model version-control platfor
 **Management Lead, Google Developer Groups on Campus, Fr. CRCE** · 2025 to now<br>
 Run operations and outreach for the Bit N Build hackathon, which drew 1,000+ teams, three times its previous best. Also built event and registration sites that stayed under 750 ms at peak, and the tool that messaged 4,000+ registrants.
 
-**Awards:** 4th nationally at Innov-AI, IIT Hyderabad · Finalist at Mumbai Hacks 2025 · Finalist at GenAI Hackathon 2025<br>
+**Awards:** Prize winner, PayFi & RWA track, at ETHChiangmai 2026 in Thailand · 4th nationally at Innov-AI, IIT Hyderabad · Finalist at Mumbai Hacks 2025 · Finalist at GenAI Hackathon 2025<br>
 **Certificates:** [AI/ML, IIT Mandi](https://verify.masaischool.com/certificate/M3c2txRjMe) · [Google Cloud Engineering](https://www.credly.com/badges/1c8c5a4a-d7ab-43de-9d39-b06f91a4016f) · [AWS Academy Cloud Architecting](https://www.credly.com/badges/82b816d1-0231-4c53-8022-2fc8a4d6b50d)
 
 <sub>The 3D station is a [Three.js scene](scene), rendered to a loop. The rest is drawn by [a few Python scripts](scripts) in this repo and refreshed every night. Switch GitHub between light and dark to change the time of day.</sub>

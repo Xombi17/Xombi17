@@ -21,9 +21,9 @@ STATIONS = [  # line, along, name, icon
     ("cl", 285, "Docker", "docker"), ("cl", 360, "AWS", None),
 ]
 STOPS = [  # project, along, lines it runs on, label tier (desktop), side
-    ("BrainBytes", 322, ["ai", "be"], 1, -1), ("FinTel AI", 388, ["ai", "be"], 0, -1),
+    ("FinTel AI", 354, ["ai", "be"], 0, -1),
     ("WellSync AI", 512, ["ai", "be", "fe", "cl"], 1, -1), ("3D ULPIN", 570, ["ai", "be", "fe"], 0, -1),
-    ("Beluga", 628, ["ai", "be", "fe"], 1, -1),
+    ("Beluga", 628, ["ai", "be", "fe"], 1, -1), ("Soi", 599, ["be", "fe", "cl"], 0, 1),
     ("Vaxi Babu", 682, ["be", "fe", "cl"], 0, 1), ("Bidstand", 735, ["be", "fe", "cl"], 1, 1),
     ("VyaparFlow", 782, ["be", "fe"], 0, 1),
 ]
@@ -111,7 +111,7 @@ def render(theme, mobile=False):
             s.circle(x, y, 3.6, LINES[ln][1])
         if mobile:
             right_edge = P(a, max(across_at(ln, a) for ln in ORDER if ln in lines or a > 640))[0]
-            if 450 < a < 640:
+            if side < 0 and a > 450:
                 s.text(x0 - k - 8, y0 + 6, name, 18, t["ink"], "display", "end", halo=t["bg"], halo_w=6)
             else:
                 s.text(right_edge + k + 8, y0 + 6, name, 17, t["ink"], "display", halo=t["bg"], halo_w=6)
